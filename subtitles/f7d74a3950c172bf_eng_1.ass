@@ -1,0 +1,586 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Default-2,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.6,0,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:01.08,0:00:02.84,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:06.01,0:00:07.67,Default-2,,0,0,0,,{\b1}They look like chrysalises.{\b0}
+Dialogue: 1,0:00:07.76,0:00:08.76,Default-2,,0,0,0,,{\b1}Any thoughts?{\b0}
+Dialogue: 1,0:00:08.84,0:00:10.59,Default-2,,0,0,0,,{\b1}I sense mana within.{\b0}
+Dialogue: 1,0:00:10.68,0:00:11.80,Default-2,,0,0,0,,{\b1}It's similar to what I felt{\b0}
+Dialogue: 1,0:00:11.89,0:00:13.22,Default-2,,0,0,0,,{\b1}when we fought\Nthe chain monster.{\b0}
+Dialogue: 1,0:00:13.31,0:00:14.68,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:14.77,0:00:16.14,Default-2,,0,0,0,,{\b1}I'll go check 'em out for us!{\b0}
+Dialogue: 1,0:00:16.23,0:00:17.60,Default-2,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:00:17.68,0:00:19.69,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:21.15,0:00:22.27,Default-2,,0,0,0,,{\b1}Uh?{\b0}
+Dialogue: 1,0:00:22.36,0:00:24.69,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:24.78,0:00:25.98,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:00:26.07,0:00:28.57,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:33.66,0:00:34.66,Default-2,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:00:34.74,0:00:36.04,Default-2,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:00:36.12,0:00:38.21,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:43.54,0:00:45.13,Default-2,,0,0,0,,{\b1}-Oh, no, are you all right?\N-[all panting]{\b0}
+Dialogue: 1,0:00:46.76,0:00:48.76,Default-2,,0,0,0,,{\b1}That creature tried to kill me.{\b0}
+Dialogue: 1,0:00:48.84,0:00:50.22,Default-2,,0,0,0,,{\b1}You saved my life, Yuke!{\b0}
+Dialogue: 1,0:00:50.30,0:00:51.84,Default-2,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:00:51.93,0:00:54.64,Default-2,,0,0,0,,{\b1}What are these things?\NSome kinda worm monsters?{\b0}
+Dialogue: 1,0:00:54.72,0:00:56.10,Default-2,,0,0,0,,{\b1}The second that eyeball\Nlooked at me,{\b0}
+Dialogue: 1,0:00:56.18,0:00:57.64,Default-2,,0,0,0,,{\b1}it's like I was paralyzed.{\b0}
+Dialogue: 1,0:00:57.72,0:00:59.31,Default-2,,0,0,0,,{\b1}Completely frozen in place!{\b0}
+Dialogue: 1,0:00:59.39,0:01:01.56,Default-2,,0,0,0,,{\b1}It's dangerous to leave them\Nhanging around.{\b0}
+Dialogue: 1,0:01:01.65,0:01:03.86,Default-2,,0,0,0,,{\b1}-We'll fight them at range.\N-Um!{\b0}
+Dialogue: 1,0:01:03.94,0:01:05.94,Default-2,,0,0,0,,{\b1}[MARINA]\NTime to break out the big guns!{\b0}
+Dialogue: 1,0:01:06.02,0:01:08.44,Default-2,,0,0,0,,{\b1}Stinger Joe,\Nlet's squash some bugs.{\b0}
+Dialogue: 1,0:01:08.53,0:01:11.20,Default-2,,0,0,0,,{\b1}-How can I be of use?\N-Try fire arrows.{\b0}
+Dialogue: 1,0:01:11.28,0:01:12.32,Default-2,,0,0,0,,{\b1}Yes, sir!{\b0}
+Dialogue: 1,0:01:12.41,0:01:14.53,Default-2,,0,0,0,,{\b1}And, Rain,\Nyou stick to ice magic.{\b0}
+Dialogue: 1,0:01:14.62,0:01:16.29,Default-2,,0,0,0,,{\b1}They have insect-like features.{\b0}
+Dialogue: 1,0:01:16.37,0:01:18.20,Default-2,,0,0,0,,{\b1}Thermal changes\Nmay prove effective.{\b0}
+Dialogue: 1,0:01:18.29,0:01:20.12,Default-2,,0,0,0,,{\b1}Hm.\NGot it.{\b0}
+Dialogue: 1,0:01:20.21,0:01:21.71,Default-2,,0,0,0,,{\b1}Physical Enchant!{\b0}
+Dialogue: 1,0:01:21.79,0:01:22.58,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:22.67,0:01:23.42,Default-2,,0,0,0,,{\b1}ENHANCED ARM STRENGTH\NENHANCED LEG STRENGTH{\b0}
+Dialogue: 1,0:01:23.50,0:01:24.25,Default-2,,0,0,0,,{\b1}ENHANCED STAMINA{\b0}
+Dialogue: 1,0:01:24.63,0:01:26.21,Default-2,,0,0,0,,{\b1}-Ready?\N-You know it.{\b0}
+Dialogue: 1,0:01:26.30,0:01:28.26,Default-2,,0,0,0,,{\b1}-I'm all set.\N-Say the word.{\b0}
+Dialogue: 1,0:01:28.34,0:01:30.30,Default-2,,0,0,0,,{\b1}-Um!\N-Now! Uh!{\b0}
+Dialogue: 1,0:01:30.38,0:01:31.72,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:33.93,0:01:35.10,Default-2,,0,0,0,,{\b1}Flash.{\b0}
+Dialogue: 1,0:01:35.18,0:01:35.72,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:35.80,0:01:37.51,Default-2,,0,0,0,,{\b1}FLASH{\b0}
+Dialogue: 1,0:01:39.89,0:01:40.93,Default-2,,0,0,0,,{\b1}Then Blindness!{\b0}
+Dialogue: 1,0:01:41.02,0:01:42.69,Default-2,,0,0,0,,{\b1}BLINDNESS{\b0}
+Dialogue: 1,0:01:42.77,0:01:43.19,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:43.27,0:01:45.36,Default-2,,0,0,0,,{\b1}Forbidden province\Nlocked in ice.{\b0}
+Dialogue: 1,0:01:45.44,0:01:46.86,Default-2,,0,0,0,,{\b1}Here!\NEat this!{\b0}
+Dialogue: 1,0:01:46.94,0:01:48.23,Default-2,,0,0,0,,{\b1}[arrow thwacks]{\b0}
+Dialogue: 1,0:01:48.32,0:01:50.57,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:52.57,0:01:53.66,Default-2,,0,0,0,,{\b1}Uh!{\b0}
+Dialogue: 1,0:01:53.74,0:01:54.91,Default-2,,0,0,0,,{\b1}Ah!{\b0}
+Dialogue: 1,0:01:54.99,0:01:56.07,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:56.16,0:01:57.49,Default-2,,0,0,0,,{\b1}[explosions]{\b0}
+Dialogue: 1,0:01:57.58,0:01:59.41,Default-2,,0,0,0,,{\b1}Rage beneath the frozen star!{\b0}
+Dialogue: 1,0:01:59.49,0:02:01.29,Default-2,,0,0,0,,{\b1}Grade five magic, Blizzard.{\b0}
+Dialogue: 1,0:02:01.37,0:02:02.46,Default-2,,0,0,0,,{\b1}Take them out!{\b0}
+Dialogue: 1,0:02:02.54,0:02:04.21,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:02:04.71,0:02:05.75,Default-2,,0,0,0,,{\b1}BLIZZARD{\b0}
+Dialogue: 1,0:02:05.92,0:02:06.96,Default-2,,0,0,0,,{\b1}Ha!{\b0}
+Dialogue: 1,0:02:07.04,0:02:08.67,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:02:09.76,0:02:10.88,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:02:10.96,0:02:12.59,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:02:12.67,0:02:14.34,Default-2,,0,0,0,,{\b1}[glass shattering]{\b0}
+Dialogue: 1,0:02:15.72,0:02:17.39,Default-2,,0,0,0,,{\b1}My spell wasn't strong enough?{\b0}
+Dialogue: 1,0:02:17.47,0:02:19.85,Default-2,,0,0,0,,{\b1}Not a problem!\NMagic Blade!{\b0}
+Dialogue: 1,0:02:19.93,0:02:21.23,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:02:21.31,0:02:22.39,Default-2,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:02:23.81,0:02:24.94,Default-2,,0,0,0,,{\b1}Critical Weapon!{\b0}
+Dialogue: 1,0:02:25.02,0:02:25.44,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:02:25.52,0:02:26.40,Default-2,,0,0,0,,{\b1}CRITICAL WEAPON{\b0}
+Dialogue: 1,0:02:26.81,0:02:28.02,Default-2,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:02:30.03,0:02:31.24,Default-2,,0,0,0,,{\b1}[screeching]{\b0}
+Dialogue: 1,0:02:31.32,0:02:32.65,Default-2,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:02:32.74,0:02:34.57,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:02:38.20,0:02:39.20,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:02:39.28,0:02:41.08,Default-2,,0,0,0,,{\b1}Nice.\NI think it's over.{\b0}
+Dialogue: 1,0:02:41.16,0:02:42.50,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:04:14.00,0:04:14.76,Default-2,,0,0,0,,{\b1}EPISODE 12: THE GOLDEN PRIESTESS{\b0}
+Dialogue: 1,0:04:14.84,0:04:15.55,Default-2,,0,0,0,,{\b1}[Yuke sighs]{\b0}
+Dialogue: 1,0:04:15.63,0:04:18.09,Default-2,,0,0,0,,{\b1}If this keeps up, we're going\Nto have a ton of these rings.{\b0}
+Dialogue: 1,0:04:19.51,0:04:21.68,Default-2,,0,0,0,,{\b1}Are they dropping\Ninstead of magic gems?{\b0}
+Dialogue: 1,0:04:21.76,0:04:23.10,Default-2,,0,0,0,,{\b1}[YUKE]\NHmm.{\b0}
+Dialogue: 1,0:04:23.18,0:04:25.27,Default-2,,0,0,0,,{\b1}It does seem to be something\Nthis dungeon's monsters{\b0}
+Dialogue: 1,0:04:25.35,0:04:26.60,Default-2,,0,0,0,,{\b1}have in common.{\b0}
+Dialogue: 1,0:04:26.68,0:04:27.77,Default-2,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:04:27.85,0:04:29.35,Default-2,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:04:29.44,0:04:30.69,Default-2,,0,0,0,,{\b1}What's wrong?{\b0}
+Dialogue: 1,0:04:32.11,0:04:33.69,Default-2,,0,0,0,,{\b1}-Marina?\N-[gasps]{\b0}
+Dialogue: 1,0:04:33.77,0:04:35.65,Default-2,,0,0,0,,{\b1}Um...I'm not sure.{\b0}
+Dialogue: 1,0:04:36.61,0:04:37.74,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:04:37.82,0:04:39.07,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:04:39.15,0:04:40.78,Default-2,,0,0,0,,{\b1}I'm going to need\Na couple of minutes{\b0}
+Dialogue: 1,0:04:40.86,0:04:42.41,Default-2,,0,0,0,,{\b1}to sort my thoughts out.{\b0}
+Dialogue: 1,0:04:42.49,0:04:43.74,Default-2,,0,0,0,,{\b1}Yeah, sure.{\b0}
+Dialogue: 1,0:04:43.83,0:04:45.12,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:04:46.25,0:04:47.83,Default-2,,0,0,0,,{\b1}Why don't we\Nrest up over there?{\b0}
+Dialogue: 1,0:04:47.91,0:04:49.62,Default-2,,0,0,0,,{\b1}We're gonna take\Na little break for now.{\b0}
+Dialogue: 1,0:04:49.71,0:04:51.17,Default-2,,0,0,0,,{\b1}Cut the stream, Camerat.{\b0}
+Dialogue: 1,0:04:51.25,0:04:53.04,Default-2,,0,0,0,,{\b1}[CAMERAT]\NGoodnight, Clover!{\b0}
+Dialogue: 1,0:04:53.13,0:04:54.50,Default-2,,0,0,0,,{\b1}[trickling]{\b0}
+Dialogue: 1,0:04:54.59,0:04:55.67,Default-2,,0,0,0,,{\b1}[sniffs]{\b0}
+Dialogue: 1,0:04:55.75,0:04:57.01,Default-2,,0,0,0,,{\b1}This smells nice.{\b0}
+Dialogue: 1,0:04:57.09,0:04:59.17,Default-2,,0,0,0,,{\b1}-[slurps] -I thought you'd\Nenjoy a berry-flavored tea.{\b0}
+Dialogue: 1,0:04:59.26,0:05:01.13,Default-2,,0,0,0,,{\b1}Though, it's pricier\Nthan our normal blend.{\b0}
+Dialogue: 1,0:05:01.22,0:05:02.22,Default-2,,0,0,0,,{\b1}Ahh.{\b0}
+Dialogue: 1,0:05:02.30,0:05:03.85,Default-2,,0,0,0,,{\b1}This stuff definitely\Nhits the spot.{\b0}
+Dialogue: 1,0:05:03.93,0:05:04.93,Default-2,,0,0,0,,{\b1}Umm.{\b0}
+Dialogue: 1,0:05:05.01,0:05:07.10,Default-2,,0,0,0,,{\b1}These cookies\Nare delicious as well.{\b0}
+Dialogue: 1,0:05:07.18,0:05:09.64,Default-2,,0,0,0,,{\b1}I'm glad to hear\Nmy baked goods pass the test.{\b0}
+Dialogue: 1,0:05:10.60,0:05:11.98,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:05:12.06,0:05:13.23,Default-2,,0,0,0,,{\b1}So, uh,{\b0}
+Dialogue: 1,0:05:13.31,0:05:15.94,Default-2,,0,0,0,,{\b1}there's something\NI want to talk to you about.{\b0}
+Dialogue: 1,0:05:16.02,0:05:17.19,Default-2,,0,0,0,,{\b1}[RAIN]\NWe're all ears.{\b0}
+Dialogue: 1,0:05:17.28,0:05:19.74,Default-2,,0,0,0,,{\b1}The bug monster\NI fought in the city square?{\b0}
+Dialogue: 1,0:05:19.82,0:05:22.41,Default-2,,0,0,0,,{\b1}I got a strong feeling\Nit was human, too.{\b0}
+Dialogue: 1,0:05:22.49,0:05:23.95,Default-2,,0,0,0,,{\b1}You did?{\b0}
+Dialogue: 1,0:05:24.03,0:05:26.37,Default-2,,0,0,0,,{\b1}But that's not the only issue.{\b0}
+Dialogue: 1,0:05:26.45,0:05:27.49,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:05:27.58,0:05:30.91,Default-2,,0,0,0,,{\b1}When I struck, I cut through\Nthe pillar it was latched onto.{\b0}
+Dialogue: 1,0:05:31.00,0:05:32.83,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:05:32.92,0:05:36.25,Default-2,,0,0,0,,{\b1}And when I did, it felt like\Nthat was really human as well.{\b0}
+Dialogue: 1,0:05:36.34,0:05:37.38,Default-2,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:05:37.46,0:05:39.67,Default-2,,0,0,0,,{\b1}In the past, my samurai job{\b0}
+Dialogue: 1,0:05:39.76,0:05:41.88,Default-2,,0,0,0,,{\b1}always accurately told me\Nwhat I'd killed,{\b0}
+Dialogue: 1,0:05:41.97,0:05:43.47,Default-2,,0,0,0,,{\b1}human or monster.{\b0}
+Dialogue: 1,0:05:43.55,0:05:45.22,Default-2,,0,0,0,,{\b1}Hmm.{\b0}
+Dialogue: 1,0:05:45.30,0:05:46.68,Default-2,,0,0,0,,{\b1}What's going on?{\b0}
+Dialogue: 1,0:05:47.56,0:05:48.81,Default-2,,0,0,0,,{\b1}Why don't we test it out?{\b0}
+Dialogue: 1,0:05:48.89,0:05:50.68,Default-2,,0,0,0,,{\b1}You can cut something else\Naround here.{\b0}
+Dialogue: 1,0:05:50.77,0:05:52.06,Default-2,,0,0,0,,{\b1}[MARINA]\NIt won't help.{\b0}
+Dialogue: 1,0:05:52.14,0:05:54.31,Default-2,,0,0,0,,{\b1}I already tried that\Nin the room next to this one.{\b0}
+Dialogue: 1,0:05:55.65,0:05:57.86,Default-2,,0,0,0,,{\b1}The results\Nturned out inconclusive.{\b0}
+Dialogue: 1,0:05:57.94,0:05:59.99,Default-2,,0,0,0,,{\b1}I think it's because\Nthe samurai part of me{\b0}
+Dialogue: 1,0:06:00.07,0:06:01.86,Default-2,,0,0,0,,{\b1}isn't fully mature yet.{\b0}
+Dialogue: 1,0:06:01.95,0:06:03.61,Default-2,,0,0,0,,{\b1}I seem to get\Nthe most accurate feelings{\b0}
+Dialogue: 1,0:06:03.70,0:06:05.62,Default-2,,0,0,0,,{\b1}whenever there's\Na life at stake.{\b0}
+Dialogue: 1,0:06:05.70,0:06:07.58,Default-2,,0,0,0,,{\b1}I'm sorry, team.{\b0}
+Dialogue: 1,0:06:07.66,0:06:09.45,Default-2,,0,0,0,,{\b1}I know this sounds strange.{\b0}
+Dialogue: 1,0:06:09.54,0:06:11.25,Default-2,,0,0,0,,{\b1}I'm glad you told us, Marina.{\b0}
+Dialogue: 1,0:06:12.00,0:06:13.67,Default-2,,0,0,0,,{\b1}You're brave.{\b0}
+Dialogue: 1,0:06:13.75,0:06:15.33,Default-2,,0,0,0,,{\b1}If you say so.{\b0}
+Dialogue: 1,0:06:15.42,0:06:18.55,Default-2,,0,0,0,,{\b1}There is definitely something\Nbizarre about this dungeon.{\b0}
+Dialogue: 1,0:06:18.63,0:06:20.51,Default-2,,0,0,0,,{\b1}Even the spirits\Nfeel out of sorts.{\b0}
+Dialogue: 1,0:06:20.59,0:06:22.47,Default-2,,0,0,0,,{\b1}-How so?\N-I don't know.{\b0}
+Dialogue: 1,0:06:22.55,0:06:24.43,Default-2,,0,0,0,,{\b1}I'm not sure the best way\Nto describe it.{\b0}
+Dialogue: 1,0:06:25.14,0:06:26.76,Default-2,,0,0,0,,{\b1}Our communications\Nare scrambled.{\b0}
+Dialogue: 1,0:06:26.85,0:06:29.60,Default-2,,0,0,0,,{\b1}Like we're having different\Nconversations with each other.{\b0}
+Dialogue: 1,0:06:29.68,0:06:32.31,Default-2,,0,0,0,,{\b1}It's almost as though\Nwe're out of sync.{\b0}
+Dialogue: 1,0:06:32.39,0:06:34.27,Default-2,,0,0,0,,{\b1}-[gasps]\N-Ah?{\b0}
+Dialogue: 1,0:06:34.35,0:06:36.06,Default-2,,0,0,0,,{\b1}This has happened before.{\b0}
+Dialogue: 1,0:06:36.15,0:06:38.69,Default-2,,0,0,0,,{\b1}It's similar to how they felt\Nin the Grey Field.{\b0}
+Dialogue: 1,0:06:38.77,0:06:39.57,Default-2,,0,0,0,,{\b1}[Yuke gasps]{\b0}
+Dialogue: 1,0:06:39.65,0:06:40.90,Default-2,,0,0,0,,{\b1}[MARINA]\NWhen we met Persephone?{\b0}
+Dialogue: 1,0:06:41.78,0:06:43.57,Default-2,,0,0,0,,{\b1}[RAIN]\NI can relate.{\b0}
+Dialogue: 1,0:06:43.65,0:06:45.61,Default-2,,0,0,0,,{\b1}The mana here is abnormal.{\b0}
+Dialogue: 1,0:06:45.70,0:06:47.28,Default-2,,0,0,0,,{\b1}There's something\Nfundamentally different{\b0}
+Dialogue: 1,0:06:47.37,0:06:48.83,Default-2,,0,0,0,,{\b1}about this dungeon air.{\b0}
+Dialogue: 1,0:06:48.91,0:06:50.29,Default-2,,0,0,0,,{\b1}I sense that, too.{\b0}
+Dialogue: 1,0:06:50.37,0:06:51.91,Default-2,,0,0,0,,{\b1}But on a physical level.{\b0}
+Dialogue: 1,0:06:52.00,0:06:54.12,Default-2,,0,0,0,,{\b1}Mr. Feldio, what should we do?{\b0}
+Dialogue: 1,0:06:54.21,0:06:56.54,Default-2,,0,0,0,,{\b1}[sighs]\NLet's go to the roof.{\b0}
+Dialogue: 1,0:06:56.63,0:06:58.67,Default-2,,0,0,0,,{\b1}We can get a view of\Nthe whole city from up there.{\b0}
+Dialogue: 1,0:06:58.75,0:06:59.80,Default-2,,0,0,0,,{\b1}Uh.{\b0}
+Dialogue: 1,0:06:59.88,0:07:02.80,Default-2,,0,0,0,,{\b1}-[CAMERAT] Zoom in!\N-[YUKE] Oh, wow.{\b0}
+Dialogue: 1,0:07:02.88,0:07:05.72,Default-2,,0,0,0,,{\b1}About as expansive as Duna,\Nif not bigger.{\b0}
+Dialogue: 1,0:07:05.80,0:07:07.85,Default-2,,0,0,0,,{\b1}[MARINA] I can't believe\Nthis is a dungeon.{\b0}
+Dialogue: 1,0:07:07.93,0:07:09.26,Default-2,,0,0,0,,{\b1}How's that possible?{\b0}
+Dialogue: 1,0:07:10.01,0:07:11.81,Default-2,,0,0,0,,{\b1}Jeez, I don't know.{\b0}
+Dialogue: 1,0:07:11.89,0:07:13.56,Default-2,,0,0,0,,{\b1}The city makes no sense.{\b0}
+Dialogue: 1,0:07:13.64,0:07:16.10,Default-2,,0,0,0,,{\b1}I'm etching everything\NI see into my brain.{\b0}
+Dialogue: 1,0:07:16.19,0:07:17.23,Default-2,,0,0,0,,{\b1}Right.{\b0}
+Dialogue: 1,0:07:17.31,0:07:19.15,Default-2,,0,0,0,,{\b1}Why don't we head over\Nto the castle?{\b0}
+Dialogue: 1,0:07:19.23,0:07:21.36,Default-2,,0,0,0,,{\b1}We'll document what\Nit looks like on the inside.{\b0}
+Dialogue: 1,0:07:22.65,0:07:23.90,Default-2,,0,0,0,,{\b1}Then, leave.{\b0}
+Dialogue: 1,0:07:23.99,0:07:26.36,Default-2,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:07:26.45,0:07:27.82,Default-2,,0,0,0,,{\b1}[SILK]\NI don't like this.{\b0}
+Dialogue: 1,0:07:27.91,0:07:29.37,Default-2,,0,0,0,,{\b1}It's too quiet.{\b0}
+Dialogue: 1,0:07:29.45,0:07:30.83,Default-2,,0,0,0,,{\b1}[YUKE]\NYou said it.{\b0}
+Dialogue: 1,0:07:30.91,0:07:34.00,Default-2,,0,0,0,,{\b1}Even though Loge swore there\Nwere other people living here.{\b0}
+Dialogue: 1,0:07:34.08,0:07:35.12,Default-2,,0,0,0,,{\b1}[MARINA]\NOh, yeah.{\b0}
+Dialogue: 1,0:07:35.21,0:07:37.17,Default-2,,0,0,0,,{\b1}Where is that guy, anyway?{\b0}
+Dialogue: 1,0:07:37.25,0:07:39.54,Default-2,,0,0,0,,{\b1}He didn't show up on the stream\Nwhen we first met him.{\b0}
+Dialogue: 1,0:07:39.63,0:07:41.80,Default-2,,0,0,0,,{\b1}Is it possible\Nwe hallucinated the old man{\b0}
+Dialogue: 1,0:07:41.88,0:07:43.55,Default-2,,0,0,0,,{\b1}and he's not actually real?{\b0}
+Dialogue: 1,0:07:43.63,0:07:45.51,Default-2,,0,0,0,,{\b1}That sounds like a stretch.{\b0}
+Dialogue: 1,0:07:45.59,0:07:47.38,Default-2,,0,0,0,,{\b1}We all saw him,\Nincluding you, Rain.{\b0}
+Dialogue: 1,0:07:47.47,0:07:48.72,Default-2,,0,0,0,,{\b1}Hm.{\b0}
+Dialogue: 1,0:07:48.80,0:07:51.22,Default-2,,0,0,0,,{\b1}And since I have\Nthis Sanity Ring Yuke gave me,{\b0}
+Dialogue: 1,0:07:51.31,0:07:53.10,Default-2,,0,0,0,,{\b1}I'm not fooled\Nby mental tricks.{\b0}
+Dialogue: 1,0:07:53.18,0:07:54.47,Default-2,,0,0,0,,{\b1}What I see is there.{\b0}
+Dialogue: 1,0:07:54.56,0:07:57.06,Default-2,,0,0,0,,{\b1}Which means Loge\Nis definitely a real person,{\b0}
+Dialogue: 1,0:07:57.14,0:07:58.40,Default-2,,0,0,0,,{\b1}not an illusion.{\b0}
+Dialogue: 1,0:07:58.48,0:08:01.06,Default-2,,0,0,0,,{\b1}If that's the case,\Nmy first concern is that{\b0}
+Dialogue: 1,0:08:01.15,0:08:03.61,Default-2,,0,0,0,,{\b1}Camerat is under some\Nsort of outside influence{\b0}
+Dialogue: 1,0:08:03.69,0:08:05.61,Default-2,,0,0,0,,{\b1}keeping it from reporting\Nwhat it sees.{\b0}
+Dialogue: 1,0:08:05.69,0:08:07.65,Default-2,,0,0,0,,{\b1}-That's not good.\N-[CAMERAT] Hm.{\b0}
+Dialogue: 1,0:08:08.61,0:08:10.99,Default-2,,0,0,0,,{\b1}-[gasps] Yuke, over there.\N-Huh?{\b0}
+Dialogue: 1,0:08:11.07,0:08:12.66,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:17.08,0:08:18.54,Default-2,,0,0,0,,{\b1}It's him again!{\b0}
+Dialogue: 1,0:08:18.62,0:08:20.00,Default-2,,0,0,0,,{\b1}[CAMERAT]\NZoom.{\b0}
+Dialogue: 1,0:08:21.50,0:08:24.38,Default-2,,0,0,0,,{\b1}Allow me to welcome you\Nto Vordan Castle.{\b0}
+Dialogue: 1,0:08:24.46,0:08:26.47,Default-2,,0,0,0,,{\b1}Stay back.\NTalk.{\b0}
+Dialogue: 1,0:08:26.55,0:08:27.88,Default-2,,0,0,0,,{\b1}What is this city?{\b0}
+Dialogue: 1,0:08:27.97,0:08:29.09,Default-2,,0,0,0,,{\b1}[snickers]{\b0}
+Dialogue: 1,0:08:29.18,0:08:31.35,Default-2,,0,0,0,,{\b1}What would you do\Nwith that knowledge?{\b0}
+Dialogue: 1,0:08:31.43,0:08:33.60,Default-2,,0,0,0,,{\b1}You're standing in a city\Nthat's been stained{\b0}
+Dialogue: 1,0:08:33.68,0:08:35.18,Default-2,,0,0,0,,{\b1}by twilight.{\b0}
+Dialogue: 1,0:08:35.27,0:08:37.06,Default-2,,0,0,0,,{\b1}The people here are so saved,{\b0}
+Dialogue: 1,0:08:37.14,0:08:38.77,Default-2,,0,0,0,,{\b1}they are beyond saving.{\b0}
+Dialogue: 1,0:08:38.85,0:08:39.90,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:08:39.98,0:08:41.52,Default-2,,0,0,0,,{\b1}The monsters\Nwe've been fighting?{\b0}
+Dialogue: 1,0:08:41.61,0:08:43.02,Default-2,,0,0,0,,{\b1}Were they at one point human?{\b0}
+Dialogue: 1,0:08:43.11,0:08:44.73,Default-2,,0,0,0,,{\b1}An interesting question!{\b0}
+Dialogue: 1,0:08:44.82,0:08:48.03,Default-2,,0,0,0,,{\b1}Perhaps you should ask yourself\Nwhat a human is, exactly.{\b0}
+Dialogue: 1,0:08:48.11,0:08:50.78,Default-2,,0,0,0,,{\b1}Is it simply a creature\Nwith four limbs and a head,{\b0}
+Dialogue: 1,0:08:50.86,0:08:53.08,Default-2,,0,0,0,,{\b1}or is there more to a person\Nthan their bodies.{\b0}
+Dialogue: 1,0:08:53.16,0:08:55.37,Default-2,,0,0,0,,{\b1}I'm not looking for some\Nphilosophical answer,{\b0}
+Dialogue: 1,0:08:55.45,0:08:57.41,Default-2,,0,0,0,,{\b1}though I suspect that\Nyou know that already.{\b0}
+Dialogue: 1,0:08:57.50,0:08:59.79,Default-2,,0,0,0,,{\b1}And yet, Mr. Yuke,\Nwhether or not something{\b0}
+Dialogue: 1,0:08:59.87,0:09:00.87,Default-2,,0,0,0,,{\b1}can be called a human{\b0}
+Dialogue: 1,0:09:00.96,0:09:03.38,Default-2,,0,0,0,,{\b1}regardless of its physical form\Nis important.{\b0}
+Dialogue: 1,0:09:03.46,0:09:05.75,Default-2,,0,0,0,,{\b1}Because my answer\Ncould change dramatically{\b0}
+Dialogue: 1,0:09:05.84,0:09:07.55,Default-2,,0,0,0,,{\b1}depending on what you believe.{\b0}
+Dialogue: 1,0:09:07.63,0:09:08.92,Default-2,,0,0,0,,{\b1}Tell me, Loge.{\b0}
+Dialogue: 1,0:09:09.01,0:09:10.47,Default-2,,0,0,0,,{\b1}What are the golden rings?{\b0}
+Dialogue: 1,0:09:10.55,0:09:11.76,Default-2,,0,0,0,,{\b1}That's easier.{\b0}
+Dialogue: 1,0:09:11.84,0:09:13.64,Default-2,,0,0,0,,{\b1}I assume that the item\Nyou're talking about{\b0}
+Dialogue: 1,0:09:13.72,0:09:15.43,Default-2,,0,0,0,,{\b1}is what we call the One Gold.{\b0}
+Dialogue: 1,0:09:15.51,0:09:17.93,Default-2,,0,0,0,,{\b1}The One Gold?\NBut there are a bunch of them.{\b0}
+Dialogue: 1,0:09:18.64,0:09:20.77,Default-2,,0,0,0,,{\b1}I want to know what\Nyou're compiling with them.{\b0}
+Dialogue: 1,0:09:20.85,0:09:22.23,Default-2,,0,0,0,,{\b1}Compiling?{\b0}
+Dialogue: 1,0:09:22.31,0:09:25.07,Default-2,,0,0,0,,{\b1}Trust me when I say that\Nwisdom does not necessarily{\b0}
+Dialogue: 1,0:09:25.15,0:09:26.48,Default-2,,0,0,0,,{\b1}bring about happiness.{\b0}
+Dialogue: 1,0:09:26.57,0:09:29.90,Default-2,,0,0,0,,{\b1}Keep that in mind, little lady\Nwith the sky-blue hair.{\b0}
+Dialogue: 1,0:09:29.99,0:09:31.95,Default-2,,0,0,0,,{\b1}Let me put it differently.{\b0}
+Dialogue: 1,0:09:32.03,0:09:34.12,Default-2,,0,0,0,,{\b1}I'm more concerned\Nwith what they can do.{\b0}
+Dialogue: 1,0:09:34.20,0:09:37.45,Default-2,,0,0,0,,{\b1}I believe you're already\Naware of that, aren't you?{\b0}
+Dialogue: 1,0:09:37.54,0:09:39.25,Default-2,,0,0,0,,{\b1}Hey, wait!{\b0}
+Dialogue: 1,0:09:39.33,0:09:41.12,Default-2,,0,0,0,,{\b1}I don't know\Nwhen we might meet again,{\b0}
+Dialogue: 1,0:09:41.21,0:09:44.38,Default-2,,0,0,0,,{\b1}but I assure you\NI'm looking forward to it.{\b0}
+Dialogue: 1,0:09:44.46,0:09:46.75,Default-2,,0,0,0,,{\b1}Until then, dear travelers.{\b0}
+Dialogue: 1,0:09:46.84,0:09:49.72,Default-2,,0,0,0,,{\b1}Whenever we do, will you\Ngive us the answer we seek?{\b0}
+Dialogue: 1,0:09:49.80,0:09:51.59,Default-2,,0,0,0,,{\b1}[LOGE]\NCalm yourself, young man.{\b0}
+Dialogue: 1,0:09:51.68,0:09:54.09,Default-2,,0,0,0,,{\b1}Let the truth\Nfind you on its own!{\b0}
+Dialogue: 1,0:09:54.93,0:09:57.51,Default-2,,0,0,0,,{\b1}Who the heck is that\Nmysterious old man?{\b0}
+Dialogue: 1,0:09:57.60,0:09:58.89,Default-2,,0,0,0,,{\b1}I have no idea.{\b0}
+Dialogue: 1,0:09:58.97,0:10:01.35,Default-2,,0,0,0,,{\b1}[door creaks open]{\b0}
+Dialogue: 1,0:10:01.44,0:10:03.77,Default-2,,0,0,0,,{\b1}Well, I'd say that looks\Nlike an invitation.{\b0}
+Dialogue: 1,0:10:03.85,0:10:05.81,Default-2,,0,0,0,,{\b1}Come on, let's go inside.{\b0}
+Dialogue: 1,0:10:05.90,0:10:07.77,Default-2,,0,0,0,,{\b1}Once we see the place,\Nwe can head back home.{\b0}
+Dialogue: 1,0:10:07.86,0:10:09.57,Default-2,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:10:09.65,0:10:11.78,Default-2,,0,0,0,,{\b1}We're now entering\NVordan Castle.{\b0}
+Dialogue: 1,0:10:11.86,0:10:13.32,Default-2,,0,0,0,,{\b1}Have fun, but be careful.{\b0}
+Dialogue: 1,0:10:14.74,0:10:16.45,Default-2,,0,0,0,,{\b1}[beeping]{\b0}
+Dialogue: 1,0:10:16.53,0:10:18.45,Default-2,,0,0,0,,{\b1}[RESEARCHER 12A]\NIs the data analysis finished?{\b0}
+Dialogue: 1,0:10:18.54,0:10:20.00,Default-2,,0,0,0,,{\b1}[RESEARCHER 12B]\NI'm looking through it now.{\b0}
+Dialogue: 1,0:10:21.12,0:10:22.66,Default-2,,0,0,0,,{\b1}[YUKE] We were able\Nto map the general layout{\b0}
+Dialogue: 1,0:10:22.75,0:10:25.04,Default-2,,0,0,0,,{\b1}of the structure\Nhe called Vordan Castle.{\b0}
+Dialogue: 1,0:10:25.13,0:10:28.25,Default-2,,0,0,0,,{\b1}There's a garden,\Na training ground, and stables.{\b0}
+Dialogue: 1,0:10:28.34,0:10:30.55,Default-2,,0,0,0,,{\b1}The bad news is,\Nwe weren't able to find a way{\b0}
+Dialogue: 1,0:10:30.63,0:10:32.72,Default-2,,0,0,0,,{\b1}to gain access\Nto the building itself.{\b0}
+Dialogue: 1,0:10:32.80,0:10:34.97,Default-2,,0,0,0,,{\b1}On top of that, the geezer\Nyou keep talking about{\b0}
+Dialogue: 1,0:10:35.05,0:10:36.72,Default-2,,0,0,0,,{\b1}didn't show up\Non the stream again.{\b0}
+Dialogue: 1,0:10:36.80,0:10:39.81,Default-2,,0,0,0,,{\b1}Still, I think it's safe to\Nrule out group hallucination.{\b0}
+Dialogue: 1,0:10:39.89,0:10:42.27,Default-2,,0,0,0,,{\b1}Do you suppose that could be\Nattributed to magic?{\b0}
+Dialogue: 1,0:10:42.35,0:10:43.69,Default-2,,0,0,0,,{\b1}It's a possibility.{\b0}
+Dialogue: 1,0:10:43.77,0:10:46.56,Default-2,,0,0,0,,{\b1}Whatever the case, your team's\Ndoing a bang up job.{\b0}
+Dialogue: 1,0:10:46.65,0:10:49.27,Default-2,,0,0,0,,{\b1}Your quest logs in particular\Nare top notch.{\b0}
+Dialogue: 1,0:10:49.36,0:10:51.28,Default-2,,0,0,0,,{\b1}Everyone appreciates your work.{\b0}
+Dialogue: 1,0:10:51.36,0:10:54.07,Default-2,,0,0,0,,{\b1}The academy would like\Nto thank you as well, Yuke.{\b0}
+Dialogue: 1,0:10:54.15,0:10:56.07,Default-2,,0,0,0,,{\b1}-You're doing great.\N-Of course!{\b0}
+Dialogue: 1,0:10:56.16,0:10:57.87,Default-2,,0,0,0,,{\b1}I'm just glad\NI can be of service.{\b0}
+Dialogue: 1,0:10:57.95,0:11:00.45,Default-2,,0,0,0,,{\b1}That said, I have to admit\NI wasn't expecting you{\b0}
+Dialogue: 1,0:11:00.54,0:11:02.70,Default-2,,0,0,0,,{\b1}to visit in person,\NViscount Bodeman.{\b0}
+Dialogue: 1,0:11:02.79,0:11:04.87,Default-2,,0,0,0,,{\b1}I wanted to see\Nthis curious dungeon{\b0}
+Dialogue: 1,0:11:04.96,0:11:07.21,Default-2,,0,0,0,,{\b1}you've been investigating\Nwith my own two eyes.{\b0}
+Dialogue: 1,0:11:07.29,0:11:10.00,Default-2,,0,0,0,,{\b1}Don't worry, I won't get\Nin the way of your mission.{\b0}
+Dialogue: 1,0:11:10.09,0:11:12.63,Default-2,,0,0,0,,{\b1}Clover has the full support\Nof the academy behind them.{\b0}
+Dialogue: 1,0:11:12.71,0:11:13.88,Default-2,,0,0,0,,{\b1}Hm, thank you!{\b0}
+Dialogue: 1,0:11:13.97,0:11:16.34,Default-2,,0,0,0,,{\b1}And can I just say that most\Nof my knowledge of dungeons{\b0}
+Dialogue: 1,0:11:16.43,0:11:18.97,Default-2,,0,0,0,,{\b1}came from your incredible\Nwriting on adventuring!{\b0}
+Dialogue: 1,0:11:19.05,0:11:20.93,Default-2,,0,0,0,,{\b1}It's truly an honor\Nto meet you.{\b0}
+Dialogue: 1,0:11:21.01,0:11:22.98,Default-2,,0,0,0,,{\b1}I'm glad my work\Nis useful in the field.{\b0}
+Dialogue: 1,0:11:23.06,0:11:24.69,Default-2,,0,0,0,,{\b1}Thanks for sharing.{\b0}
+Dialogue: 1,0:11:24.77,0:11:26.56,Default-2,,0,0,0,,{\b1}Now, then,\Nas for this dungeon.{\b0}
+Dialogue: 1,0:11:26.65,0:11:28.98,Default-2,,0,0,0,,{\b1}In all honesty,\NI'm not entirely certain{\b0}
+Dialogue: 1,0:11:29.06,0:11:31.23,Default-2,,0,0,0,,{\b1}it will ever be open\Nto the public.{\b0}
+Dialogue: 1,0:11:31.32,0:11:33.40,Default-2,,0,0,0,,{\b1}Do you think\Nit'll be sealed away?{\b0}
+Dialogue: 1,0:11:33.49,0:11:35.28,Default-2,,0,0,0,,{\b1}Before we discuss that,\Nlet's talk about{\b0}
+Dialogue: 1,0:11:35.36,0:11:37.11,Default-2,,0,0,0,,{\b1}the monster materials\Nyou brought us.{\b0}
+Dialogue: 1,0:11:37.20,0:11:38.62,Default-2,,0,0,0,,{\b1}We've examined them closely.{\b0}
+Dialogue: 1,0:11:39.49,0:11:41.70,Default-2,,0,0,0,,{\b1}The official\Nmaterial appraisal.{\b0}
+Dialogue: 1,0:11:41.79,0:11:43.95,Default-2,,0,0,0,,{\b1}"These rings\Ncome from either humans{\b0}
+Dialogue: 1,0:11:44.04,0:11:45.46,Default-2,,0,0,0,,{\b1}or similar beings."{\b0}
+Dialogue: 1,0:11:46.29,0:11:47.79,Default-2,,0,0,0,,{\b1}We were right\Nabout their origin.{\b0}
+Dialogue: 1,0:11:47.88,0:11:50.25,Default-2,,0,0,0,,{\b1}What?\NThis isn't a surprise to you?{\b0}
+Dialogue: 1,0:11:50.34,0:11:51.63,Default-2,,0,0,0,,{\b1}One of Clover's party members{\b0}
+Dialogue: 1,0:11:51.71,0:11:53.76,Default-2,,0,0,0,,{\b1}recently acquired\Nthe samurai job.{\b0}
+Dialogue: 1,0:11:53.84,0:11:55.17,Default-2,,0,0,0,,{\b1}She said slaying\Nthese monsters{\b0}
+Dialogue: 1,0:11:55.26,0:11:56.68,Default-2,,0,0,0,,{\b1}felt like cutting\Nthrough a human.{\b0}
+Dialogue: 1,0:11:56.76,0:11:59.22,Default-2,,0,0,0,,{\b1}Let's assume all of the\Nmonsters were humane.{\b0}
+Dialogue: 1,0:11:59.30,0:12:01.05,Default-2,,0,0,0,,{\b1}That includes the Chain Man,\Nchrysalises,{\b0}
+Dialogue: 1,0:12:01.14,0:12:03.68,Default-2,,0,0,0,,{\b1}and creatures you haven't\Nyet encountered inside.{\b0}
+Dialogue: 1,0:12:03.77,0:12:06.89,Default-2,,0,0,0,,{\b1}If that's true, we cannot allow\Nordinary adventurers to enter.{\b0}
+Dialogue: 1,0:12:07.64,0:12:09.15,Default-2,,0,0,0,,{\b1}No, of course, you can't.{\b0}
+Dialogue: 1,0:12:09.23,0:12:11.90,Default-2,,0,0,0,,{\b1}If we let any ol' explorer\Ninside the place,{\b0}
+Dialogue: 1,0:12:11.98,0:12:14.74,Default-2,,0,0,0,,{\b1}we'd be asking for all kinds\Nof trouble or even an Overflow,{\b0}
+Dialogue: 1,0:12:14.82,0:12:16.24,Default-2,,0,0,0,,{\b1}which would be\Na real nightmare.{\b0}
+Dialogue: 1,0:12:16.32,0:12:17.53,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:12:17.61,0:12:20.12,Default-2,,0,0,0,,{\b1}It sounds like this could be\Nan extremely dangerous dungeon{\b0}
+Dialogue: 1,0:12:20.20,0:12:21.87,Default-2,,0,0,0,,{\b1}that nobody understands.{\b0}
+Dialogue: 1,0:12:21.95,0:12:24.49,Default-2,,0,0,0,,{\b1}Another thing, I have to know.{\b0}
+Dialogue: 1,0:12:24.58,0:12:27.29,Default-2,,0,0,0,,{\b1}Were Marina's\Nother feelings accurate?{\b0}
+Dialogue: 1,0:12:27.37,0:12:30.42,Default-2,,0,0,0,,{\b1}[Marina humming]{\b0}
+Dialogue: 1,0:12:32.67,0:12:34.55,Default-2,,0,0,0,,{\b1}She said slicing\Nthrough a stone pillar{\b0}
+Dialogue: 1,0:12:34.63,0:12:36.47,Default-2,,0,0,0,,{\b1}felt the same\Nas attacking a person?{\b0}
+Dialogue: 1,0:12:36.55,0:12:38.76,Default-2,,0,0,0,,{\b1}I've seen wild things\Nin my day, but this?{\b0}
+Dialogue: 1,0:12:39.72,0:12:41.89,Default-2,,0,0,0,,{\b1}I brought back samples\Nof the grounds and buildings{\b0}
+Dialogue: 1,0:12:41.97,0:12:44.06,Default-2,,0,0,0,,{\b1}from our last attempt\Nto map the place.{\b0}
+Dialogue: 1,0:12:44.14,0:12:46.52,Default-2,,0,0,0,,{\b1}The researchers should\Nalready be processing them.{\b0}
+Dialogue: 1,0:12:46.60,0:12:47.60,Default-2,,0,0,0,,{\b1}Get in here!{\b0}
+Dialogue: 1,0:12:47.68,0:12:48.77,Default-2,,0,0,0,,{\b1}[STAFF 12A]\NUh, yes, ma'am?{\b0}
+Dialogue: 1,0:12:48.85,0:12:50.56,Default-2,,0,0,0,,{\b1}You got some wood\Nand rocks and stuff{\b0}
+Dialogue: 1,0:12:50.65,0:12:52.27,Default-2,,0,0,0,,{\b1}from this boy,\Nyesterday, didn't ya?{\b0}
+Dialogue: 1,0:12:52.36,0:12:54.19,Default-2,,0,0,0,,{\b1}Have the appraisals\Nbeen completed yet?{\b0}
+Dialogue: 1,0:12:54.27,0:12:55.28,Default-2,,0,0,0,,{\b1}No, ma'am.{\b0}
+Dialogue: 1,0:12:55.36,0:12:56.90,Default-2,,0,0,0,,{\b1}But I was assured\Nthe official reports{\b0}
+Dialogue: 1,0:12:56.99,0:12:58.36,Default-2,,0,0,0,,{\b1}would be ready by tomorrow.{\b0}
+Dialogue: 1,0:12:58.45,0:13:00.45,Default-2,,0,0,0,,{\b1}You go smack that\Nappraiser on the keister{\b0}
+Dialogue: 1,0:13:00.53,0:13:01.82,Default-2,,0,0,0,,{\b1}and tell him to get a move on!{\b0}
+Dialogue: 1,0:13:01.91,0:13:03.87,Default-2,,0,0,0,,{\b1}-I want those results!\N-Right away.{\b0}
+Dialogue: 1,0:13:04.83,0:13:05.83,Default-2,,0,0,0,,{\b1}[MANIELLA]\NI swear.{\b0}
+Dialogue: 1,0:13:05.91,0:13:07.87,Default-2,,0,0,0,,{\b1}Also, did you get our note\Nabout the golden rings?{\b0}
+Dialogue: 1,0:13:08.12,0:13:11.63,Default-2,,0,0,0,,{\b1}Yes. We've begun production\Non the material Rain asked for.{\b0}
+Dialogue: 1,0:13:11.71,0:13:14.00,Default-2,,0,0,0,,{\b1}Rest assured we've got\Ngood people on the job.{\b0}
+Dialogue: 1,0:13:14.09,0:13:15.34,Default-2,,0,0,0,,{\b1}She'll be happy to know that.{\b0}
+Dialogue: 1,0:13:15.42,0:13:17.26,Default-2,,0,0,0,,{\b1}There's one more\Nimportant detail{\b0}
+Dialogue: 1,0:13:17.34,0:13:18.72,Default-2,,0,0,0,,{\b1}I need to share with you, Yuke.{\b0}
+Dialogue: 1,0:13:19.34,0:13:21.59,Default-2,,0,0,0,,{\b1}You know\Nwhat happened to Misty?{\b0}
+Dialogue: 1,0:13:21.68,0:13:23.30,Default-2,,0,0,0,,{\b1}They felt unwell\Nin the dungeon.{\b0}
+Dialogue: 1,0:13:23.39,0:13:25.01,Default-2,,0,0,0,,{\b1}So they backed out\Nof the mission.{\b0}
+Dialogue: 1,0:13:25.10,0:13:26.60,Default-2,,0,0,0,,{\b1}We have reports\Nthat some people{\b0}
+Dialogue: 1,0:13:26.68,0:13:27.98,Default-2,,0,0,0,,{\b1}watching their stream at home{\b0}
+Dialogue: 1,0:13:28.06,0:13:30.98,Default-2,,0,0,0,,{\b1}experienced similar effects\Ndespite not being on the scene.{\b0}
+Dialogue: 1,0:13:31.06,0:13:32.23,Default-2,,0,0,0,,{\b1}Huh?{\b0}
+Dialogue: 1,0:13:32.31,0:13:34.73,Default-2,,0,0,0,,{\b1}There were several cases,\Nranging from mild illness{\b0}
+Dialogue: 1,0:13:34.82,0:13:36.02,Default-2,,0,0,0,,{\b1}to violent outbursts.{\b0}
+Dialogue: 1,0:13:36.11,0:13:37.86,Default-2,,0,0,0,,{\b1}Onsets were quite sudden.{\b0}
+Dialogue: 1,0:13:37.94,0:13:39.40,Default-2,,0,0,0,,{\b1}It's probably safe to assume{\b0}
+Dialogue: 1,0:13:39.49,0:13:41.61,Default-2,,0,0,0,,{\b1}that something\Nfrom the stream is to blame.{\b0}
+Dialogue: 1,0:13:41.70,0:13:42.74,Default-2,,0,0,0,,{\b1}I see.{\b0}
+Dialogue: 1,0:13:42.82,0:13:44.53,Default-2,,0,0,0,,{\b1}Maybe it was\Nthe light after all.{\b0}
+Dialogue: 1,0:13:44.62,0:13:48.25,Default-2,,0,0,0,,{\b1}If so, it must have a way\Nof affecting people's minds.{\b0}
+Dialogue: 1,0:13:48.33,0:13:49.45,Default-2,,0,0,0,,{\b1}[LOGE]\NYou're standing in a city{\b0}
+Dialogue: 1,0:13:49.54,0:13:52.08,Default-2,,0,0,0,,{\b1}that's been stained\Nby twilight.{\b0}
+Dialogue: 1,0:13:52.17,0:13:53.96,Default-2,,0,0,0,,{\b1}The people here are so saved,{\b0}
+Dialogue: 1,0:13:54.04,0:13:55.96,Default-2,,0,0,0,,{\b1}they are beyond saving.{\b0}
+Dialogue: 1,0:13:56.04,0:13:57.25,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:13:58.34,0:14:00.97,Default-2,,0,0,0,,{\b1}Investigations into that\Nare on hold for now.{\b0}
+Dialogue: 1,0:14:01.05,0:14:03.09,Default-2,,0,0,0,,{\b1}The government has much\Nthey need to consider.{\b0}
+Dialogue: 1,0:14:03.18,0:14:04.43,Default-2,,0,0,0,,{\b1}They're the ones who'll decide{\b0}
+Dialogue: 1,0:14:04.51,0:14:06.31,Default-2,,0,0,0,,{\b1}whether the dungeon\Nis to be sealed.{\b0}
+Dialogue: 1,0:14:06.39,0:14:07.51,Default-2,,0,0,0,,{\b1}I understand.{\b0}
+Dialogue: 1,0:14:07.60,0:14:09.77,Default-2,,0,0,0,,{\b1}While they're deciding,\Nwhat should Clover do?{\b0}
+Dialogue: 1,0:14:09.85,0:14:12.69,Default-2,,0,0,0,,{\b1}We may want you to explore\Nthe area a few more times{\b0}
+Dialogue: 1,0:14:12.77,0:14:14.15,Default-2,,0,0,0,,{\b1}to test our theories.{\b0}
+Dialogue: 1,0:14:14.23,0:14:17.32,Default-2,,0,0,0,,{\b1}As such, we'd like you to stay\Nin Duna for the time being.{\b0}
+Dialogue: 1,0:14:17.40,0:14:19.44,Default-2,,0,0,0,,{\b1}I've already talked\Nto the Singing Fawn.{\b0}
+Dialogue: 1,0:14:19.53,0:14:21.40,Default-2,,0,0,0,,{\b1}-They've agreed.\N-Okay.{\b0}
+Dialogue: 1,0:14:21.49,0:14:22.49,Default-2,,0,0,0,,{\b1}It's settled.{\b0}
+Dialogue: 1,0:14:22.57,0:14:24.36,Default-2,,0,0,0,,{\b1}We'll wait for orders in Duna.{\b0}
+Dialogue: 1,0:14:24.45,0:14:26.07,Default-2,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:14:27.33,0:14:28.99,Default-2,,0,0,0,,{\b1}[NENE]\NYuke, it's terrible!{\b0}
+Dialogue: 1,0:14:29.08,0:14:31.16,Default-2,,0,0,0,,{\b1}That girl got\Nall weird and glowy!{\b0}
+Dialogue: 1,0:14:31.25,0:14:32.54,Default-2,,0,0,0,,{\b1}-Glowy?\N-Yeah.{\b0}
+Dialogue: 1,0:14:32.62,0:14:34.50,Default-2,,0,0,0,,{\b1}Like she's made\Nof light or something!{\b0}
+Dialogue: 1,0:14:34.58,0:14:35.71,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:14:36.67,0:14:37.92,Default-2,,0,0,0,,{\b1}Hm.{\b0}
+Dialogue: 1,0:14:38.00,0:14:39.21,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:14:40.34,0:14:42.26,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:14:43.97,0:14:46.35,Default-2,,0,0,0,,{\b1}Uh, do you think she's okay?{\b0}
+Dialogue: 1,0:14:46.43,0:14:47.55,Default-2,,0,0,0,,{\b1}What happened to her?{\b0}
+Dialogue: 1,0:14:47.64,0:14:48.76,Default-2,,0,0,0,,{\b1}I'm don't really know.{\b0}
+Dialogue: 1,0:14:48.85,0:14:50.77,Default-2,,0,0,0,,{\b1}She just started floating.{\b0}
+Dialogue: 1,0:14:50.85,0:14:53.69,Default-2,,0,0,0,,{\b1}Nothing in particular\Nseemed to trigger it.{\b0}
+Dialogue: 1,0:14:53.77,0:14:55.90,Default-2,,0,0,0,,{\b1}[NIBERUNE (GOLDEN PRIESTESS)]\NI've been waiting for you.{\b0}
+Dialogue: 1,0:14:55.98,0:14:57.44,Default-2,,0,0,0,,{\b1}Yuke Feldio.{\b0}
+Dialogue: 1,0:14:57.52,0:14:59.32,Default-2,,0,0,0,,{\b1}You know me?\NWho are you?{\b0}
+Dialogue: 1,0:14:59.40,0:15:03.20,Default-2,,0,0,0,,{\b1}In the past, I was known\Nas the Golden Priestess.{\b0}
+Dialogue: 1,0:15:03.28,0:15:04.61,Default-2,,0,0,0,,{\b1}The Golden Priestess?{\b0}
+Dialogue: 1,0:15:06.07,0:15:07.07,Default-2,,0,0,0,,{\b1}I am here to warn you{\b0}
+Dialogue: 1,0:15:07.16,0:15:09.41,Default-2,,0,0,0,,{\b1}that there is\Nvery little time remaining.{\b0}
+Dialogue: 1,0:15:09.49,0:15:11.41,Default-2,,0,0,0,,{\b1}The world you live in\Nis in danger.{\b0}
+Dialogue: 1,0:15:11.50,0:15:13.00,Default-2,,0,0,0,,{\b1}Before long,\Nyou will find yourself{\b0}
+Dialogue: 1,0:15:13.08,0:15:14.58,Default-2,,0,0,0,,{\b1}facing a culling.{\b0}
+Dialogue: 1,0:15:14.67,0:15:17.38,Default-2,,0,0,0,,{\b1}-What are you talking about?\N-And what's a "culling?"{\b0}
+Dialogue: 1,0:15:17.46,0:15:20.38,Default-2,,0,0,0,,{\b1}It means the slaughter of those\Nwho aren't needed.{\b0}
+Dialogue: 1,0:15:20.46,0:15:23.30,Default-2,,0,0,0,,{\b1}Now that our world has begun\Nto break into yours,{\b0}
+Dialogue: 1,0:15:23.38,0:15:25.84,Default-2,,0,0,0,,{\b1}it will likely destroy\Nyour existence.{\b0}
+Dialogue: 1,0:15:25.93,0:15:27.59,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:15:27.68,0:15:30.51,Default-2,,0,0,0,,{\b1}You have seen Glad Shi-im.\NYou were all there.{\b0}
+Dialogue: 1,0:15:31.47,0:15:33.68,Default-2,,0,0,0,,{\b1}Twilight, distortion,{\b0}
+Dialogue: 1,0:15:33.77,0:15:35.14,Default-2,,0,0,0,,{\b1}and a bloated consciousness{\b0}
+Dialogue: 1,0:15:35.23,0:15:37.69,Default-2,,0,0,0,,{\b1}will one day blanket\Nthis entire world.{\b0}
+Dialogue: 1,0:15:38.56,0:15:39.57,Default-2,,0,0,0,,{\b1}[NENE]\N"Twilight."{\b0}
+Dialogue: 1,0:15:39.65,0:15:41.73,Default-2,,0,0,0,,{\b1}Are you talking about\Nthat golden light?{\b0}
+Dialogue: 1,0:15:41.82,0:15:43.74,Default-2,,0,0,0,,{\b1}[NIBERUNE (GOLDEN PRIESTESS)]\NThe light of the setting sun.{\b0}
+Dialogue: 1,0:15:43.82,0:15:45.57,Default-2,,0,0,0,,{\b1}It is the cause\Nof the distortion{\b0}
+Dialogue: 1,0:15:45.65,0:15:47.57,Default-2,,0,0,0,,{\b1}and the essence of the culling.{\b0}
+Dialogue: 1,0:15:47.66,0:15:50.20,Default-2,,0,0,0,,{\b1}I knew that light\Nwas something terrible.{\b0}
+Dialogue: 1,0:15:50.28,0:15:53.75,Default-2,,0,0,0,,{\b1}This is basically proof\Nit's also what afflicted Misty.{\b0}
+Dialogue: 1,0:15:53.83,0:15:56.00,Default-2,,0,0,0,,{\b1}You're saying we'll be\Nswallowed by it as well?{\b0}
+Dialogue: 1,0:15:56.08,0:15:57.33,Default-2,,0,0,0,,{\b1}Don't you feel it?{\b0}
+Dialogue: 1,0:15:57.42,0:16:00.17,Default-2,,0,0,0,,{\b1}You already crossed\Nthe border between worlds.{\b0}
+Dialogue: 1,0:16:00.25,0:16:01.42,Default-2,,0,0,0,,{\b1}Is that true?{\b0}
+Dialogue: 1,0:16:01.50,0:16:03.26,Default-2,,0,0,0,,{\b1}How do you know all this?{\b0}
+Dialogue: 1,0:16:03.34,0:16:05.59,Default-2,,0,0,0,,{\b1}You have deep ties\Nwith the twilight.{\b0}
+Dialogue: 1,0:16:05.67,0:16:08.05,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:16:08.14,0:16:10.26,Default-2,,0,0,0,,{\b1}So long as you avoid\Ngoing too far,{\b0}
+Dialogue: 1,0:16:10.35,0:16:12.18,Default-2,,0,0,0,,{\b1}it is unlikely to take you.{\b0}
+Dialogue: 1,0:16:12.26,0:16:13.47,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:16:13.56,0:16:15.64,Default-2,,0,0,0,,{\b1}Seek out Loge, Clover.{\b0}
+Dialogue: 1,0:16:15.73,0:16:17.98,Default-2,,0,0,0,,{\b1}He holds all the wisdom\Nworth knowing.{\b0}
+Dialogue: 1,0:16:18.06,0:16:19.86,Default-2,,0,0,0,,{\b1}The disappearing old guy?{\b0}
+Dialogue: 1,0:16:19.94,0:16:21.48,Default-2,,0,0,0,,{\b1}We've met him a few times,{\b0}
+Dialogue: 1,0:16:21.57,0:16:23.36,Default-2,,0,0,0,,{\b1}but he won't say\Nanything useful.{\b0}
+Dialogue: 1,0:16:23.44,0:16:25.15,Default-2,,0,0,0,,{\b1}Then you must make him speak.{\b0}
+Dialogue: 1,0:16:25.24,0:16:27.53,Default-2,,0,0,0,,{\b1}He teeters on the edge\Nof normalcy.{\b0}
+Dialogue: 1,0:16:27.61,0:16:29.20,Default-2,,0,0,0,,{\b1}He manages to exist{\b0}
+Dialogue: 1,0:16:29.28,0:16:31.16,Default-2,,0,0,0,,{\b1}by distorting his presence.{\b0}
+Dialogue: 1,0:16:31.24,0:16:32.24,Default-2,,0,0,0,,{\b1}I don't get it.{\b0}
+Dialogue: 1,0:16:32.33,0:16:34.29,Default-2,,0,0,0,,{\b1}Why are you telling us\Nabout this?{\b0}
+Dialogue: 1,0:16:34.37,0:16:35.91,Default-2,,0,0,0,,{\b1}We should have fallen.{\b0}
+Dialogue: 1,0:16:36.00,0:16:39.04,Default-2,,0,0,0,,{\b1}The foolish king,\Nhis unknown people.{\b0}
+Dialogue: 1,0:16:39.12,0:16:41.00,Default-2,,0,0,0,,{\b1}Every last one of us.{\b0}
+Dialogue: 1,0:16:41.08,0:16:44.76,Default-2,,0,0,0,,{\b1}And yet, we could not\Naccept our collapse.{\b0}
+Dialogue: 1,0:16:44.84,0:16:46.13,Default-2,,0,0,0,,{\b1}We bargained.{\b0}
+Dialogue: 1,0:16:46.22,0:16:48.76,Default-2,,0,0,0,,{\b1}And we wished for our\Neternity to be golden.{\b0}
+Dialogue: 1,0:16:48.84,0:16:50.05,Default-2,,0,0,0,,{\b1}Golden?{\b0}
+Dialogue: 1,0:16:50.14,0:16:52.47,Default-2,,0,0,0,,{\b1}That which no human\Nshould have touched,{\b0}
+Dialogue: 1,0:16:52.55,0:16:54.31,Default-2,,0,0,0,,{\b1}for it is cursed.{\b0}
+Dialogue: 1,0:16:54.39,0:16:56.31,Default-2,,0,0,0,,{\b1}The fruit\Nof the great World Tree,{\b0}
+Dialogue: 1,0:16:56.39,0:16:58.94,Default-2,,0,0,0,,{\b1}that can grant your every wish.{\b0}
+Dialogue: 1,0:16:59.02,0:17:00.27,Default-2,,0,0,0,,{\b1}I'm confused.{\b0}
+Dialogue: 1,0:17:00.35,0:17:02.27,Default-2,,0,0,0,,{\b1}What kind of wish\Nwould create a city{\b0}
+Dialogue: 1,0:17:02.36,0:17:04.19,Default-2,,0,0,0,,{\b1}trapped inside a dungeon?{\b0}
+Dialogue: 1,0:17:04.27,0:17:05.94,Default-2,,0,0,0,,{\b1}Yuke Feldio.{\b0}
+Dialogue: 1,0:17:06.03,0:17:08.24,Default-2,,0,0,0,,{\b1}You must stop\Nthe Twilight King.{\b0}
+Dialogue: 1,0:17:08.32,0:17:10.53,Default-2,,0,0,0,,{\b1}And you must destroy the gold.{\b0}
+Dialogue: 1,0:17:10.61,0:17:13.87,Default-2,,0,0,0,,{\b1}Should you fail,\Nthis world will be lost.{\b0}
+Dialogue: 1,0:17:13.95,0:17:16.79,Default-2,,0,0,0,,{\b1}It will be swallowed\Nby twilight as well.{\b0}
+Dialogue: 1,0:17:16.87,0:17:20.00,Default-2,,0,0,0,,{\b1}Take our sins from us, please.{\b0}
+Dialogue: 1,0:17:20.08,0:17:21.38,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:17:23.79,0:17:25.55,Default-2,,0,0,0,,{\b1}[gasps]\NHuh?{\b0}
+Dialogue: 1,0:17:26.46,0:17:28.26,Default-2,,0,0,0,,{\b1}-Uh?\N-[YUKE] Are you hurt?{\b0}
+Dialogue: 1,0:17:28.34,0:17:30.43,Default-2,,0,0,0,,{\b1}No, I don't think so.{\b0}
+Dialogue: 1,0:17:30.51,0:17:32.39,Default-2,,0,0,0,,{\b1}Your voice\Nis totally different!{\b0}
+Dialogue: 1,0:17:33.05,0:17:34.97,Default-2,,0,0,0,,{\b1}[sighs]\NHi, there.{\b0}
+Dialogue: 1,0:17:35.06,0:17:36.27,Default-2,,0,0,0,,{\b1}Sorry about that.{\b0}
+Dialogue: 1,0:17:36.35,0:17:38.06,Default-2,,0,0,0,,{\b1}It's a pleasure\Nto meet you all.{\b0}
+Dialogue: 1,0:17:39.18,0:17:41.27,Default-2,,0,0,0,,{\b1}I'm glad you finally woke up.{\b0}
+Dialogue: 1,0:17:41.35,0:17:42.56,Default-2,,0,0,0,,{\b1}What's your name?{\b0}
+Dialogue: 1,0:17:42.65,0:17:43.86,Default-2,,0,0,0,,{\b1}I'm Niberune.{\b0}
+Dialogue: 1,0:17:43.94,0:17:46.53,Default-2,,0,0,0,,{\b1}-How about just "Rune!"\N-Okay.{\b0}
+Dialogue: 1,0:17:46.61,0:17:49.11,Default-2,,0,0,0,,{\b1}Perfect.\NHow are you feeling, Rune?{\b0}
+Dialogue: 1,0:17:49.19,0:17:50.49,Default-2,,0,0,0,,{\b1}Hmm.{\b0}
+Dialogue: 1,0:17:50.57,0:17:51.99,Default-2,,0,0,0,,{\b1}A little mixed up.{\b0}
+Dialogue: 1,0:17:52.07,0:17:54.37,Default-2,,0,0,0,,{\b1}The divine aura she had\Njust disappeared.{\b0}
+Dialogue: 1,0:17:54.45,0:17:55.66,Default-2,,0,0,0,,{\b1}You're right.{\b0}
+Dialogue: 1,0:17:55.74,0:17:57.04,Default-2,,0,0,0,,{\b1}But the presence\Nof the twilight{\b0}
+Dialogue: 1,0:17:57.12,0:17:58.50,Default-2,,0,0,0,,{\b1}remains inside of her.{\b0}
+Dialogue: 1,0:17:58.58,0:17:59.62,Default-2,,0,0,0,,{\b1}What does that mean?{\b0}
+Dialogue: 1,0:17:59.71,0:18:00.96,Default-2,,0,0,0,,{\b1}Is she connected to the city{\b0}
+Dialogue: 1,0:18:01.04,0:18:02.83,Default-2,,0,0,0,,{\b1}or is it part of the light\Nin her body?{\b0}
+Dialogue: 1,0:18:02.92,0:18:04.92,Default-2,,0,0,0,,{\b1}Never mind, it's obvious, huh?{\b0}
+Dialogue: 1,0:18:05.00,0:18:07.00,Default-2,,0,0,0,,{\b1}[YUKE]\NUm...Niberune.{\b0}
+Dialogue: 1,0:18:07.09,0:18:09.67,Default-2,,0,0,0,,{\b1}Do you...remember\Nwhat just happened?{\b0}
+Dialogue: 1,0:18:09.76,0:18:11.51,Default-2,,0,0,0,,{\b1}Yes, a little bit.{\b0}
+Dialogue: 1,0:18:11.59,0:18:14.55,Default-2,,0,0,0,,{\b1}Though, that wasn't\Nactually me saying stuff.{\b0}
+Dialogue: 1,0:18:14.64,0:18:15.80,Default-2,,0,0,0,,{\b1}She's a fragment.{\b0}
+Dialogue: 1,0:18:15.89,0:18:18.22,Default-2,,0,0,0,,{\b1}A piece of someone\Nwho lives inside of me.{\b0}
+Dialogue: 1,0:18:18.31,0:18:20.27,Default-2,,0,0,0,,{\b1}But she's not with me anymore.{\b0}
+Dialogue: 1,0:18:20.35,0:18:22.39,Default-2,,0,0,0,,{\b1}Okay, then.\NYou're good.{\b0}
+Dialogue: 1,0:18:22.48,0:18:23.77,Default-2,,0,0,0,,{\b1}You don't need to worry now.{\b0}
+Dialogue: 1,0:18:25.02,0:18:27.32,Default-2,,0,0,0,,{\b1}If that entity spoke the truth,{\b0}
+Dialogue: 1,0:18:27.40,0:18:28.94,Default-2,,0,0,0,,{\b1}we're in big trouble.{\b0}
+Dialogue: 1,0:18:29.03,0:18:30.57,Default-2,,0,0,0,,{\b1}The world is at stake.{\b0}
+Dialogue: 1,0:18:30.65,0:18:33.74,Default-2,,0,0,0,,{\b1}And it's far more than ordinary\Nadventurers like us can handle.{\b0}
+Dialogue: 1,0:18:34.45,0:18:37.08,Default-2,,0,0,0,,{\b1}ONE WEEK LATER{\b0}
+Dialogue: 1,0:18:37.16,0:18:38.95,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:18:39.04,0:18:40.37,Default-2,,0,0,0,,{\b1}[BEDIBORE]\NApologies.{\b0}
+Dialogue: 1,0:18:40.45,0:18:42.58,Default-2,,0,0,0,,{\b1}Could you give me\Na moment alone with Yuke?{\b0}
+Dialogue: 1,0:18:42.66,0:18:43.71,Default-2,,0,0,0,,{\b1}What's the problem?{\b0}
+Dialogue: 1,0:18:43.79,0:18:46.38,Default-2,,0,0,0,,{\b1}You think an old lady\Nwould be gettin' in the way?{\b0}
+Dialogue: 1,0:18:46.46,0:18:48.67,Default-2,,0,0,0,,{\b1}I'm kidding.\NHave fun, gents.{\b0}
+Dialogue: 1,0:18:48.75,0:18:50.05,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:18:50.34,0:18:51.22,Default-2,,0,0,0,,{\b1}ROYAL ACADEMY DIRECTOR\NMARQUIS BEDIBORE{\b0}
+Dialogue: 1,0:18:51.30,0:18:53.88,Default-2,,0,0,0,,{\b1}I hope you're not feeling\Nnervous right now.{\b0}
+Dialogue: 1,0:18:54.26,0:18:56.09,Default-2,,0,0,0,,{\b1}What?\NOf course, I'm nervous.{\b0}
+Dialogue: 1,0:18:56.18,0:18:57.80,Default-2,,0,0,0,,{\b1}The viscount was one thing.{\b0}
+Dialogue: 1,0:18:57.89,0:18:59.85,Default-2,,0,0,0,,{\b1}But I had no idea\Nthe academy director{\b0}
+Dialogue: 1,0:18:59.93,0:19:01.14,Default-2,,0,0,0,,{\b1}would show up here, too.{\b0}
+Dialogue: 1,0:19:01.23,0:19:02.35,Default-2,,0,0,0,,{\b1}That so?{\b0}
+Dialogue: 1,0:19:02.43,0:19:04.27,Default-2,,0,0,0,,{\b1}When I read through\NBodeman's report,{\b0}
+Dialogue: 1,0:19:04.35,0:19:06.77,Default-2,,0,0,0,,{\b1}I knew I had to see you\Nright away.{\b0}
+Dialogue: 1,0:19:06.86,0:19:07.86,Default-2,,0,0,0,,{\b1}A culling.{\b0}
+Dialogue: 1,0:19:07.94,0:19:09.48,Default-2,,0,0,0,,{\b1}That's what\Nyou called it, right?{\b0}
+Dialogue: 1,0:19:09.57,0:19:11.44,Default-2,,0,0,0,,{\b1}Yes, that's right.{\b0}
+Dialogue: 1,0:19:11.53,0:19:13.61,Default-2,,0,0,0,,{\b1}Marquis, may I ask something?{\b0}
+Dialogue: 1,0:19:13.70,0:19:14.70,Default-2,,0,0,0,,{\b1}Please do.{\b0}
+Dialogue: 1,0:19:14.78,0:19:16.91,Default-2,,0,0,0,,{\b1}Pretend I'm another adventurer.{\b0}
+Dialogue: 1,0:19:16.99,0:19:18.70,Default-2,,0,0,0,,{\b1}I'd prefer that\Nyou spoke freely.{\b0}
+Dialogue: 1,0:19:19.49,0:19:22.08,Default-2,,0,0,0,,{\b1}-What is a culling?\N-Hm.{\b0}
+Dialogue: 1,0:19:22.16,0:19:24.00,Default-2,,0,0,0,,{\b1}I suppose you\Nought to know everything.{\b0}
+Dialogue: 1,0:19:24.79,0:19:27.38,Default-2,,0,0,0,,{\b1}You are the one who has\Nbeen chosen, after all.{\b0}
+Dialogue: 1,0:19:27.46,0:19:28.54,Default-2,,0,0,0,,{\b1}To do what?{\b0}
+Dialogue: 1,0:19:28.63,0:19:30.25,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:30.34,0:19:32.13,Default-2,,0,0,0,,{\b1}[BEDIBORE] This old mural\Nis in the basement{\b0}
+Dialogue: 1,0:19:32.21,0:19:33.47,Default-2,,0,0,0,,{\b1}of the royal household.{\b0}
+Dialogue: 1,0:19:34.97,0:19:37.43,Default-2,,0,0,0,,{\b1}My father, the former\Nacademy director,{\b0}
+Dialogue: 1,0:19:37.51,0:19:39.35,Default-2,,0,0,0,,{\b1}spent a significant\Namount of time{\b0}
+Dialogue: 1,0:19:39.43,0:19:41.77,Default-2,,0,0,0,,{\b1}-researching it.\N-[Yuke gasps]{\b0}
+Dialogue: 1,0:19:41.85,0:19:43.73,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:43.81,0:19:45.02,Default-2,,0,0,0,,{\b1}[BEDIBORE]\NCan you read that?{\b0}
+Dialogue: 1,0:19:45.10,0:19:47.69,Default-2,,0,0,0,,{\b1}No, sir.\NI never learned ancient script.{\b0}
+Dialogue: 1,0:19:47.77,0:19:50.32,Default-2,,0,0,0,,{\b1}According to my father,\Nthe culling could be viewed{\b0}
+Dialogue: 1,0:19:50.40,0:19:52.11,Default-2,,0,0,0,,{\b1}as a worldwide trial of sorts.{\b0}
+Dialogue: 1,0:19:52.19,0:19:54.57,Default-2,,0,0,0,,{\b1}-And that means?\N-Well...{\b0}
+Dialogue: 1,0:19:54.65,0:19:56.61,Default-2,,0,0,0,,{\b1}do you believe\Nin parallel worlds?{\b0}
+Dialogue: 1,0:19:56.70,0:19:59.16,Default-2,,0,0,0,,{\b1}We have clues\Nof their existence.{\b0}
+Dialogue: 1,0:19:59.24,0:20:02.45,Default-2,,0,0,0,,{\b1}In Achromatic Darkness,\NI may have seen one.{\b0}
+Dialogue: 1,0:20:02.54,0:20:03.58,Default-2,,0,0,0,,{\b1}Excellent.{\b0}
+Dialogue: 1,0:20:03.66,0:20:05.46,Default-2,,0,0,0,,{\b1}Then listen closely.{\b0}
+Dialogue: 1,0:20:05.54,0:20:08.04,Default-2,,0,0,0,,{\b1}Generally,\Nthese worlds don't overlap.{\b0}
+Dialogue: 1,0:20:08.13,0:20:10.34,Default-2,,0,0,0,,{\b1}But there are times\Nwhen they attempt to merge{\b0}
+Dialogue: 1,0:20:10.42,0:20:12.30,Default-2,,0,0,0,,{\b1}with one another.{\b0}
+Dialogue: 1,0:20:12.38,0:20:14.51,Default-2,,0,0,0,,{\b1}The catastrophic event\Nthat determines{\b0}
+Dialogue: 1,0:20:14.59,0:20:16.26,Default-2,,0,0,0,,{\b1}which world remains{\b0}
+Dialogue: 1,0:20:16.34,0:20:18.51,Default-2,,0,0,0,,{\b1}is known as a culling.{\b0}
+Dialogue: 1,0:20:18.59,0:20:20.68,Default-2,,0,0,0,,{\b1}Based on what I've read,\Nhowever,{\b0}
+Dialogue: 1,0:20:20.76,0:20:23.81,Default-2,,0,0,0,,{\b1}we've found ourselves in quite\Na unique set of circumstances.{\b0}
+Dialogue: 1,0:20:24.64,0:20:27.98,Default-2,,0,0,0,,{\b1}I don't think this merging\Nis something our world wants.{\b0}
+Dialogue: 1,0:20:28.06,0:20:30.06,Default-2,,0,0,0,,{\b1}Instead,\Nit is being forced upon us{\b0}
+Dialogue: 1,0:20:30.15,0:20:32.73,Default-2,,0,0,0,,{\b1}by what you call\Nthe Twilight City.{\b0}
+Dialogue: 1,0:20:32.82,0:20:34.48,Default-2,,0,0,0,,{\b1}When Niberune was glowing,{\b0}
+Dialogue: 1,0:20:34.57,0:20:37.20,Default-2,,0,0,0,,{\b1}she spoke as though\Nit were an accident.{\b0}
+Dialogue: 1,0:20:37.28,0:20:39.62,Default-2,,0,0,0,,{\b1}Something they didn't\Nmean to happen.{\b0}
+Dialogue: 1,0:20:39.70,0:20:40.91,Default-2,,0,0,0,,{\b1}Hmm.{\b0}
+Dialogue: 1,0:20:41.24,0:20:42.37,Default-2,,0,0,0,,{\b1}[curtain rustling]{\b0}
+Dialogue: 1,0:20:43.20,0:20:46.79,Default-2,,0,0,0,,{\b1}Be that as it may, the culling\Nis now at our doorstep.{\b0}
+Dialogue: 1,0:20:46.87,0:20:49.46,Default-2,,0,0,0,,{\b1}And that means\NI need you to handle it.{\b0}
+Dialogue: 1,0:20:49.54,0:20:51.08,Default-2,,0,0,0,,{\b1}Me?{\b0}
+Dialogue: 1,0:20:51.17,0:20:52.84,Default-2,,0,0,0,,{\b1}Look at the mural again.{\b0}
+Dialogue: 1,0:20:52.92,0:20:54.80,Default-2,,0,0,0,,{\b1}The culling can be avoided.{\b0}
+Dialogue: 1,0:20:54.88,0:20:55.92,Default-2,,0,0,0,,{\b1}But that will take someone{\b0}
+Dialogue: 1,0:20:56.01,0:20:57.97,Default-2,,0,0,0,,{\b1}acting to preserve\Nour existence.{\b0}
+Dialogue: 1,0:20:58.68,0:20:59.72,Default-2,,0,0,0,,{\b1}Behold.{\b0}
+Dialogue: 1,0:20:59.80,0:21:01.43,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:03.72,0:21:05.77,Default-2,,0,0,0,,{\b1}-This is the hero.\N-[gasps]{\b0}
+Dialogue: 1,0:21:05.85,0:21:07.73,Default-2,,0,0,0,,{\b1}[YUKE]\NDon't tell me...{\b0}
+Dialogue: 1,0:21:07.81,0:21:10.15,Default-2,,0,0,0,,{\b1}That's right.\NYuke Feldio.{\b0}
+Dialogue: 1,0:21:10.23,0:21:11.94,Default-2,,0,0,0,,{\b1}You will become our hero.{\b0}
+Dialogue: 1,0:21:12.02,0:21:14.19,Default-2,,0,0,0,,{\b1}And will ensure\Nour world's survival.{\b0}
+Dialogue: 1,0:22:45.03,0:22:45.70,Default-2,,0,0,0,,{\b1}BIBLION, THE BOOK SPIRIT{\b0}
+Dialogue: 1,0:22:45.78,0:22:48.33,Default-2,,0,0,0,,{\b1}[CAMERAT] Next time.\N"Biblion, the Book Spirit."{\b0}
+
+ 
